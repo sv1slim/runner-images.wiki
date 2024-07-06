@@ -2,7 +2,7 @@ Step 1: Install Packer
 For Windows:
 
 	1. Download Packer:
-		○ Go to the Packer releases page [Install | Packer | HashiCorp Developer](https://developer.hashicorp.com/packer/install#windows)
+		○ Go to the Packer [release page](https://developer.hashicorp.com/packer/install#windows).
 		○ Download the appropriate zip file for Windows.
 		
 	2. Extract the Zip File:
@@ -10,7 +10,6 @@ For Windows:
 		
 	3. Add Packer to the System PATH:
 		○ Go to System Properties > Advanced > "Environment Variables" 
-
 		○ Add "**C:\packer**" to the "**Path**" variable
 		○ Add "**packer**" as a system variable with the path "**C:\Packer\packer.exe**" 
 	
