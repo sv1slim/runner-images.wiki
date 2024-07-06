@@ -9,8 +9,8 @@
 	
 3. Add Packer to the System PATH:
 	* Go to System Properties > Advanced > "Environment Variables" 
-	* Add **C:\packer** to the **Path **variable
-	* Add "**packer**" as a system variable with the path "**C:\Packer\packer.exe**" 
+	* Add **C:\packer** to the **Path** variable
+	* Add **packer** as a system variable with the path **C:\Packer\packer.exe**
 	
 4. Verify the Installation:
 	* Open a new Command Prompt or PowerShell window.
